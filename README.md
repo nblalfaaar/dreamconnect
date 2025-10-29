@@ -83,10 +83,11 @@ mkdir uploads
 chmod 755 uploads
 
 ### 4. Akses Aplikasi
-
+```plaintext
 Buka browser: http://localhost/dreamconnect
 Login Admin: username : admin, password : password
 Login User Demo: username nabilah, password : nabilah (bisa lihat semua user ketika login sebagai admin)
+```
 
 ## Struktur Folder
 
