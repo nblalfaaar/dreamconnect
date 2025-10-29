@@ -42,7 +42,7 @@ DreamConnect adalah aplikasi web CRUD sederhana yang dibangun dengan PHP Native 
 **sql**
 -- Import file dreamconnect.sql melalui phpMyAdmin atau command line:
 mysql -u username -p dreamconnect < dreamconnect.sql atau buat database dreamconnect.sql:
--- dreamconnect Database
+```plaintext
 CREATE DATABASE IF NOT EXISTS dreamconnect;
 USE dreamconnect;
 
@@ -70,6 +70,7 @@ FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
 -- (password: password) untuk admin
 INSERT INTO users (username, email, password, role)
 VALUES ('admin', 'admin@dreamconnect.com', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'admin');
+```
 
 ### 2. Konfigurasi database
 

@@ -1,4 +1,3 @@
--- dreamconnect Database
 CREATE DATABASE IF NOT EXISTS dreamconnect;
 USE dreamconnect;
 
