@@ -93,7 +93,6 @@ body {
   cursor: pointer;
 }
 
-/* Make sure the toggle is above the nav menu and easy to press */
 .nav-toggle {
   position: relative;
   z-index: 1101;
@@ -168,7 +167,6 @@ body {
   overflow: hidden;
 }
 
-/* Make card headers wrap content on small screens (title + action) */
 .card-header {
   display: flex;
   justify-content: space-between;
@@ -795,7 +793,7 @@ body {
     flex-direction: column;
     padding: 1rem;
     display: none;
-    z-index: 1100; /* make sure menu sits under the toggle */
+    z-index: 1100;
   }
 
   body.nav-open .nav-menu {
@@ -853,7 +851,6 @@ body {
   }
 }
 
-/* Small helper grid used on admin index (Quick Actions / System Info) */
 .split-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -867,14 +864,12 @@ body {
   }
 }
 
-/* Responsive tables */
 .table-responsive {
   width: 100%;
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
 }
 
-/* Make images and media scale */
 img,
 video,
 iframe {
@@ -909,7 +904,6 @@ iframe {
   }
 }
 
-/* Improved responsive tables: convert table rows into card-like blocks on small screens */
 @media (max-width: 768px) {
   .table-responsive {
     padding: 0.5rem;
@@ -944,14 +938,12 @@ iframe {
     color: var(--royal-purple);
   }
 
-  /* Actions become stacked buttons and full-width */
   .table-responsive table tbody td .btn {
     display: block;
     width: 100%;
     margin: 0.45rem 0;
   }
 
-  /* Reduce padding for tiny screens */
   @media (max-width: 420px) {
     .table-responsive table tbody td::before {
       display: block;
@@ -986,7 +978,6 @@ footer .footer-brand {
   background-clip: text;
 }
 
-/* New enhanced footer layout */
 .site-footer {
   background: linear-gradient(135deg, var(--deep-purple), var(--royal-purple));
   color: var(--cream);
@@ -1106,9 +1097,8 @@ footer .footer-brand {
   text-decoration: underline;
 }
 
-/* === AUTH PAGES: center form content for login/register === */
 .auth-card .card-body {
-  text-align: center; /* center headings and helper text */
+  text-align: center;
 }
 .auth-card .form-label {
   display: block;

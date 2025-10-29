@@ -113,7 +113,6 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   });
 
-  // Add data-label attributes to table cells for responsive mobile layout
   const responsiveTables = document.querySelectorAll(".table-responsive table");
   responsiveTables.forEach((table) => {
     const headers = Array.from(table.querySelectorAll("thead th")).map((th) => th.innerText.trim());
@@ -137,7 +136,6 @@ document.addEventListener("DOMContentLoaded", function () {
       }
     };
 
-    // initial state
     toggleScrollBtn();
 
     window.addEventListener("scroll", toggleScrollBtn, { passive: true });
@@ -165,11 +163,9 @@ document.addEventListener("DOMContentLoaded", function () {
       );
       io.observe(heroImage);
     } else if (heroImage) {
-      // Fallback: add class immediately
       heroImage.classList.add("in-view");
     }
   } catch (err) {
-    // non-fatal
     console.warn("hero image observer failed", err);
   }
 });

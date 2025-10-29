@@ -13,7 +13,7 @@
                 </div>
 
                 <div class="footer-col footer-links-col">
-                    <h4>Quick Links</h4>
+                    <h4>Tautan Cepat</h4>
                     <ul>
                         <li><a href="<?php echo BASE_URL; ?>/index.php">Beranda</a></li>
                         <li><a href="<?php echo BASE_URL; ?>/user/all_posts.php">Semua Postingan</a></li>
@@ -23,7 +23,7 @@
                 </div>
 
                 <div class="footer-col footer-news-col">
-                    <h4>Kontak & Newsletter</h4>
+                    <h4>Kontak & Email</h4>
                     <p class="muted">Butuh bantuan atau ingin berkolaborasi? Tinggalkan emailmu.</p>
                     <form class="footer-newsletter" method="POST" action="#" onsubmit="alert('Terima kasih! (Dummy)'); return false;">
                         <input type="email" name="newsletter_email" placeholder="email@contoh.com" required class="form-control">
@@ -33,7 +33,7 @@
             </div>
 
             <div class="footer-bottom">
-                <p>&copy; <?php echo date('Y'); ?> DreamConnect. All rights reserved.</p>
+                <p>&copy; <?php echo date('Y'); ?> DreamConnect. Semua hak dilindungi undang-undang.</p>
             </div>
         </div>
     </footer>

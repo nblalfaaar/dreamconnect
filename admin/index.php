@@ -88,7 +88,6 @@ $posts = $stmt->fetchAll(PDO::FETCH_ASSOC);
     </div>
 </div>
 
-            <!-- Pagination for admin posts -->
             <?php if (isset($totalPages) && $totalPages > 1): ?>
                 <div class="pagination">
                     <?php for ($i = 1; $i <= $totalPages; $i++): ?>
